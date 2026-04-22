@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+scipy
+matplotlib
+plotly
+openpyxl
+tensorly
+scikit-learn
+openai
+pyarrow
+fpdf2
+pytest

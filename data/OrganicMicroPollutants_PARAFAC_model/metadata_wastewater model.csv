@@ -1,0 +1,21 @@
+sample_identifier;sample_type;detailed_description;sampling 
+WW1;Wastewater;GAK in Day1;November
+WW2;Wastewater;GAK in Day2;November
+WW3;Wastewater;GAK in Day3;November
+WW4;Wastewater;GAK in Day4;November
+WW5;Wastewater;GAK in Day5;November
+WW6;Wastewater;GAKout1 Day 1;November
+WW7;Wastewater;GAKout1 Day 2;November
+WW8;Wastewater;GAKout1 Day 3;November
+WW9;Wastewater;GAKout1 Day 4;November
+WW10;Wastewater;GAKout1 Day 5;November
+WW11;Wastewater;GAKout2 Day 1;November
+WW12;Wastewater;GAKout2 Day 2;November
+WW13;Wastewater;GAKout2 Day 3;November
+WW14;Wastewater;GAKout2 Day 4;November
+WW15;Wastewater;GAKout2 Day 5;November
+WW16;Wastewater;MBBR Day 1;November
+WW17;Wastewater;MBBR Day 2;November
+WW18;Wastewater;MBBR Day 3;November
+WW19;Wastewater;MBBR Day 4;November
+WW20;Wastewater;MBBR Day 5;November

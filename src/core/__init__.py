@@ -1,0 +1,1 @@
+"""SmartEEM core package."""
