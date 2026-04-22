@@ -34,7 +34,6 @@ Bundled example data:
 
 - [`README.md`](README.md): project overview, installation, usage, and publication notes
 - [`LICENSE.txt`](LICENSE.txt): MIT license text required for archival submission
-- [`LICENSE`](LICENSE): duplicate MIT license file kept for standard GitHub license detection
 - [`src/backend`](src/backend): FastAPI API layer, workspace state, serialization, and in-app documentation payloads
 - [`src/core`](src/core): loaders, preprocessing, analysis, persistence, report generation, and export workflows
 - [`src/frontend`](src/frontend): Vue 3 + TypeScript frontend source
